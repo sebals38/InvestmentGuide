@@ -31,7 +31,7 @@ GitHub Actions의 `daily.yml`이 평일에 하루 두 번 `dashboard.py`를 돌�
 - `docs/`는 인터넷에 공개된다. 계좌 금액이나 개인정보가 들어가지 않게 한다.
 - 규칙 숫자는 코드가 아니라 `config.yaml`에서 바꾸고, 바꾼 이유를 `CHANGELOG.md`에 적는다. 손실 중에는 바꾸지 않고, 변경 간격은 최소 30일이다. 요청 없이 바꾸지 않는다.
 - `engine.py`는 대시보드와 백테스트가 같이 쓴다. 고치면 양쪽 결과가 바뀐다.
-- `data/market.csv`, `report/history.csv`, `config.yaml`의 `position_weight_cap_pct`·`position_stop_pct`·`account_drawdown_stop_pct`·`account_soft_drawdown_pct`는 KiwoomApi 저장소도 읽는다. 이름이나 위치를 바꾸기 전에 알린다.
+- `data/market.csv`, `report/history.csv`, `config.yaml`의 `position_weight_cap_pct`·`position_warn_pct`·`position_stop_pct`·`account_drawdown_stop_pct`·`account_soft_drawdown_pct`는 KiwoomApi 저장소도 읽는다. 이름이나 위치를 바꾸기 전에 알린다.
 - `.env`와 예전 키 파일(`fred_api_key.txt`, `ecos_api_key.txt`, `krx_login.txt`)은 내용을 출력하거나 커밋하지 않는다. 지금 코드가 읽는 것은 `.env`뿐이다.
 
 ## 가상환경

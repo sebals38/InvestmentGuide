@@ -11,6 +11,7 @@ version: "0.9"
 rules:
   position_stop_pct: 10           # 포지션별 고정 손절 (~10%). "충격"이라고 넓히지 않는다
   position_weight_cap_pct: 15     # 단일 포지션 비중 상한 (10~15%). 실수 1건 = 계좌 1~1.5%
+  position_warn_pct: 10           # 한 종목 비중이 이 값을 넘으면 '주의' (KiwoomApi 잔고 점검용. 상한은 위 15%)
   account_drawdown_stop_pct: 15   # 계좌 고점 대비 -15% → 어떤 경우에도 신규 진입 중단·전면 재점검
   account_soft_drawdown_pct: 8    # -8% 부터 신규 포지션 리스크 절반 (참고용 경고선)
   cash_definition: "만기 2년 이하 채권·MMF 만 현금으로 인정. 장기채는 포지션(비중 상한·손절 적용)"
